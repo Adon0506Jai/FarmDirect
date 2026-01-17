@@ -1,0 +1,25 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-img {
+  height: auto;
+  display: block;
+}
+
+.logo-small .logo-img {
+  max-width: 100px;
+  max-height: 100px;
+}
+
+.logo-medium .logo-img {
+  max-width: 150px;
+  max-height: 150px;
+}
+
+.logo-large .logo-img {
+  max-width: 200px;
+  max-height: 200px;
+}
